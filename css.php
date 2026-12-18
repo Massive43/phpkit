@@ -2,7 +2,7 @@
 // Decoy
 if (!isset($_GET['x'])) {
     header("Content-Type: text/css");
-    echo "/* Default Admin Color Scheme */";
+    echo "/* Default Admin Color Schdhdheme */";
     exit;
 }
 
